@@ -69,7 +69,7 @@ public class HelloJava {
 실습 2 간단한 입출력으로 틱택토 게임 구현하기
 
 [2-1 기본소스](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_01_TicTacToe/src/Ex2017_01_TicTacToe.java)
-[2-2 승부판정](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_01_TicTacToe/src/Ex2017_01_TicTacToe.java)
+[2-2 승부판정](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_02_TicTacToe/src/Ex2017_02_TicTacToe.java)
 
 #### 프로그래밍 테스트 
 
