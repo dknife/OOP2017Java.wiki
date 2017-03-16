@@ -32,6 +32,19 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 --------------------
 
+실습 3 반복, 배열
+
+[3-1 반복문 이해](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_01_TicTacToe/src/Ex2017_01_TicTacToe.java)
+
+
+실습 2 간단한 입출력으로 틱택토 게임 구현하기
+
+[2-1 기본소스](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_01_TicTacToe/src/Ex2017_01_TicTacToe.java)
+
+[2-2 승부판정](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_02_TicTacToe/src/Ex2017_02_TicTacToe.java)
+
+[2-3 TicTacToe 완성](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_03_TicTacToe/src/Ex2017_03_TicTacToe.java)
+
 
 #### 실습 1 - JDK 사용
 
@@ -66,13 +79,7 @@ public class HelloJava {
 }
 ```
 
-실습 2 간단한 입출력으로 틱택토 게임 구현하기
 
-[2-1 기본소스](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_01_TicTacToe/src/Ex2017_01_TicTacToe.java)
-
-[2-2 승부판정](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_02_TicTacToe/src/Ex2017_02_TicTacToe.java)
-
-[2-3 TicTacToe 완성](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_03_TicTacToe/src/Ex2017_03_TicTacToe.java)
 
 #### 프로그래밍 테스트 
 
