@@ -72,6 +72,8 @@ public class HelloJava {
 
 [2-2 승부판정](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_02_TicTacToe/src/Ex2017_02_TicTacToe.java)
 
+[2-3 TicTacToe 완성](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_03_TicTacToe/src/Ex2017_03_TicTacToe.java)
+
 #### 프로그래밍 테스트 
 
 -------------------
