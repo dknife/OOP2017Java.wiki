@@ -38,7 +38,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [3-2 배열 연습](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_03_02_arrayBasics/src/Ex2017_03_02_arrayBasics.java)
 
-[3-3 불규칙 배열과 for-each 연습](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_03_02_arrayBasics/src/Ex2017_03_02_arrayBasics.java)
+[3-3 불규칙 배열과 for-each 연습](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_03_04_IrregularArray/src/Ex2017_03_04_IrregularArray.java)
 
 
 
@@ -92,17 +92,15 @@ public class HelloJava {
 
 #### 강의 노트 
 
-[강의 1 - 자바 소개와 Eclipse 설치] 
-(https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/01_JavaIntro.pdf)
+[강의 1 - 자바 소개와 Eclipse 설치](https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/01_JavaIntro.pdf)
 
-[강의 2 - 자바 기본 프로그래밍]
-(https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/02_JavaBasicProgramming.pdf)
+[강의 2 - 자바 기본 프로그래밍](https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/02_JavaBasicProgramming.pdf)
 
 [강의 3 - 반복문, 배열, 예외처리](https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/03_LoopArrayException.pdf)
 
-[강의 4 - 클래스와 객체의 이해] (https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/04_ClassAndInstance.pdf)
+[강의 4 - 클래스와 객체의 이해](https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/04_ClassAndInstance.pdf)
 
-[강의 5 - 상속의 이해] (https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/05_InheritancePolymorphism.pdf)
+[강의 5 - 상속의 이해](https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/05_InheritancePolymorphism.pdf)
 
 [강의 6 - 패키지](https://github.com/dknife/OOP2017Java/raw/master/LectureNotes/06_Packages.pdf)
 
