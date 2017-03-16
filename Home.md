@@ -38,6 +38,9 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [3-2 배열 연습](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_03_02_arrayBasics/src/Ex2017_03_02_arrayBasics.java)
 
+[3-3 불규칙 배열과 for-each 연습](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_03_02_arrayBasics/src/Ex2017_03_02_arrayBasics.java)
+
+
 
 실습 2 간단한 입출력으로 틱택토 게임 구현하기
 
