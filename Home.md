@@ -37,6 +37,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [4-1 클래스 만들기](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_04_01_Class/src)
 
+[4-2 배열 분석 클래스 만들기]()
 
 실습 3 반복, 배열
 
