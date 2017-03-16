@@ -39,7 +39,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [4-2 배열 분석 클래스 만들기](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_04_02_ArrayAnalyzer/src)
 
-[4-3 도형 면적 구하기]()
+[4-3 도형 면적 구하기](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_04_03_AreaComputer/src)
 
 [4-4 학생 성적 처리]()
 
