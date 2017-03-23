@@ -43,7 +43,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [5-2 값과 참조](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_05_02_ValueAndReference/src)
 
-[5-3 상속]()
+[5-3 상속](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_05_03_Inheritance/src)
 
 실습 4 클래스 기초
 
