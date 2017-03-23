@@ -1,8 +1,8 @@
 <h2><a href="http://dknife.github.io">강영민 홈페이지로 돌아가기</a></h2>
 
-###2017-1학기 동명대학교 게임공학과
+### 2017-1학기 동명대학교 게임공학과
 
-###객체지향 프로그래밍 (Java) 수업
+### 객체지향 프로그래밍 (Java) 수업
 --------------------------------
 
 수업의 목표: Java를 이용하여 객체지향 프로그래밍의 개념을 이해한다.
@@ -41,7 +41,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [5-1 날짜 클래스로 접근지정자 이해](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_05_01_Date/src)
 
-[5-2 값과 참조]()
+[5-2 값과 참조](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_05_02_ValueAndReference/src)
 
 실습 4 클래스 기초
 
