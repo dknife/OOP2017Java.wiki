@@ -43,7 +43,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [6-2 Generic Vector](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_06_02_Generic/src/Ex2017_06_02_Generic.java)
 
-[6-2 제너릭 클래스 만들기]()
+[6-2 제너릭 클래스 만들기](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_06_03_GenericClass/src)
 
 
 실습 5 클래스 실습
