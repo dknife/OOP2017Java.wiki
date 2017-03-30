@@ -41,7 +41,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [6-1 인터페이스를 통한 다중 상속](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_06_01_Interface/src)
 
-[6-2 Generic Vector]()
+[6-2 Generic Vector](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_06_02_Generic/src/Ex2017_06_02_Generic.java)
 
 실습 5 클래스 실습
 
