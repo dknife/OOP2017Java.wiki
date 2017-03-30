@@ -37,6 +37,10 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 --------------------
 
+실습 6 인터페이스 이해
+
+[6-1 인터페이스를 통한 다중 상속]()
+
 실습 5 클래스 실습
 
 [5-1 날짜 클래스로 접근지정자 이해](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_05_01_Date/src)
