@@ -41,7 +41,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 [7-1 스윙 시작](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_07_01_SwingStart/src/Ex2017_07_01_SwingStart.java)
 
 [7-2 배치 관리자]
-(https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_07_01_SwingStart/src/Ex2017_07_01_SwingStart.java)
+(https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_07_02_SwingLayouts/src/Ex2017_07_02_SwingLayouts.java)
 
 [7-3 이벤트 기초](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_07_01_SwingStart/src/Ex2017_07_01_SwingStart.java)
 
