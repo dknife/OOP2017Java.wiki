@@ -46,7 +46,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [tictactoe engine](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_03_02_TictactoeEngine/src)
 
-[7-4 GUI TicTacToe]()
+[7-4 GUI TicTacToe](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_07_GUITicTacToe/src)
 
 실습 6 인터페이스 이해
 
