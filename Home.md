@@ -44,8 +44,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [7-3 이벤트 기초](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_07_03_Action/src/Ex2017_07_03_Action.java)
 
-[tictactoe engine]
-(https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_03_02_TictactoeEngine/src)
+[tictactoe engine](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_03_02_TictactoeEngine/src)
 
 실습 6 인터페이스 이해
 
