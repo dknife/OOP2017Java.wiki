@@ -39,7 +39,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 실습 8 스윙 계속
 
-<img src=https://github.com/dknife/OOP2017Java/blob/master/images/imagesCheckBox.PNG width=100>
+<img src=https://github.com/dknife/OOP2017Java/blob/master/images/imagesCheckbox.PNG width=100>
 
 [8-1 이미지 버튼](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_08_01_ImageButton/src/Ex2017_08_01_ImageButton.java)
 
