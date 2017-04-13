@@ -39,11 +39,9 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 실습 8 스윙 계속
 
-<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/bulletAndGL.PNG width=100>
+<img src=https://github.com/dknife/OOP2017Java/blob/master/images/imagesCheckBox.PNG width=100>
 
 [8-1 이미지 버튼]()
-
-<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/bulletAndGL.PNG width=100>
 
 [8-2 이미지 체크박스]()
 
@@ -60,6 +58,8 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 [7-3 이벤트 기초](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_07_03_Action/src/Ex2017_07_03_Action.java)
 
 [tictactoe engine](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_03_02_TictactoeEngine/src)
+
+<img src=https://github.com/dknife/OOP2017Java/blob/master/images/tictactoe.PNG width=100>
 
 [7-4 GUI TicTacToe](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_07_GUITicTacToe/src)
 
