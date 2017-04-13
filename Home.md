@@ -50,7 +50,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 실습 7 스윙과 GUI
 
-<img src=https://github.com/dknife/2016LecPBM/blob/master/ExCode/images/bulletAndGL.PNG height=100>
+<img src=https://github.com/dknife/OOP2017Java/blob/master/images/0702Buttons.PNG height=100>
 <img src=https://github.com/dknife/OOP2017Java/blob/master/images/0703layout.PNG height=100>
 
 [7-1 스윙 시작](https://github.com/dknife/OOP2017Java/blob/master/ExCodes/Ex2017_07_01_SwingStart/src/Ex2017_07_01_SwingStart.java)
