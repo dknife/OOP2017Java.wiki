@@ -48,7 +48,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [9-2 Runnable로 쓰레드]()
 
-[9-1 동작하는 레이블]()
+[9-1 동작하는 레이블](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_09_03_Flicker/src)
 
 실습 8 스윙 계속
 
