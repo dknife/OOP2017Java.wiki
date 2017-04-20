@@ -42,6 +42,10 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 --------------------
 
+실습 9 쓰레드와 멀티태스킹
+
+[9-1 쓰레드](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_09_01_SimpleThread/src)
+
 실습 8 스윙 계속
 
 <img src=https://github.com/dknife/OOP2017Java/blob/master/images/imagesCheckbox.PNG width=100>
