@@ -46,7 +46,7 @@ Java JDK를 설치하고 Eclipse를 설치하여 프로그래밍이 가능한 �
 
 [9-1 쓰레드](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_09_01_SimpleThread/src)
 
-[9-2 Runnable로 쓰레드]()
+[9-2 Runnable로 쓰레드](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_09_02_Runnable/src)
 
 [9-1 동작하는 레이블](https://github.com/dknife/OOP2017Java/tree/master/ExCodes/Ex2017_09_03_Flicker/src)
 
