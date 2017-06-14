@@ -3,6 +3,9 @@
 ### 2017-1학기 동명대학교 게임공학과
 
 ### 객체지향 프로그래밍 (Java) 수업
+
+[[성적확인|2017_oop_scores]]
+
 --------------------------------
 
 [기말고사용 이미지](https://github.com/dknife/OOP2017Java/tree/master/imagesForGame)
